@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "981132891398",
+    "project_id": "shaale-vikas-5dd37",
+    "storage_bucket": "shaale-vikas-5dd37.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:981132891398:android:ea384605ed462f69d9ba87",
+        "android_client_info": {
+          "package_name": "com.example.shaalevikas"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBuLySh7xHYQ6SiyVPSVjfyY16CBgbTR1A"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
